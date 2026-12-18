@@ -1,0 +1,2 @@
+run,dataset_commit,model,seed,imgsz,batch,epochs,gpu,seconds,peak_val_map50_epoch,peak_val_map50,last_val_map50,best_pt_val_map50,source
+initial_baseline_42,4dc8a21,yolov8n.pt,42,640,16,100,Tesla T4,747.958,1,0.04594,0.00449,0.0458,results.csv and Colab final validation output
