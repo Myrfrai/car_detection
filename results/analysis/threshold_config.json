@@ -1,0 +1,12 @@
+{
+    "confidence_threshold": 0.2,
+    "matching_iou": 0.5,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "selection_metric": "Mean F1 across 6 models",
+    "selection_split": "validation",
+    "validation_images": 32,
+    "validation_objects": 202,
+    "threshold_step": 0.05,
+    "mean_f1": 0.6144195247815845
+}

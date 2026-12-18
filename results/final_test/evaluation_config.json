@@ -1,0 +1,48 @@
+{
+  "confidence_threshold": 0.2,
+  "matching_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "selection_metric": "Mean F1 across 6 models",
+  "selection_split": "validation",
+  "validation_images": 32,
+  "validation_objects": 202,
+  "threshold_step": 0.05,
+  "mean_f1": 0.6144195247815845,
+  "minimum_prediction_confidence": 0.001,
+  "ultralytics_version": "8.4.247",
+  "torch_version": "2.14.1+cpu",
+  "device": "cpu",
+  "experiments": [
+    [
+      "snow_baseline_42",
+      640,
+      42
+    ],
+    [
+      "snow_baseline_123",
+      640,
+      123
+    ],
+    [
+      "snow_baseline_2026",
+      640,
+      2026
+    ],
+    [
+      "snow_improved_42",
+      960,
+      42
+    ],
+    [
+      "snow_improved_123",
+      960,
+      123
+    ],
+    [
+      "snow_improved_2026",
+      960,
+      2026
+    ]
+  ]
+}

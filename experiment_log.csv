@@ -1,11 +1,11 @@
-run,dataset_commit,model,seed,imgsz,batch,epochs,gpu,seconds,peak_val_map50_epoch,peak_val_map50,last_val_map50,best_pt_val_map50,source,dataset,status,val_precision,val_recall,val_map50_95,direct_val_map50
-initial_baseline_42,4dc8a21,yolov8n.pt,42,640,16,100,Tesla T4,747.958,1,0.04594,0.00449,0.0458,results.csv and Colab final validation output,initial,completed,0.11999,0.13861,0.01369,
-parking_baseline_42,,yolov8n.pt,42,640,16,100,Tesla T4,,24,0.2553,0.1726,,Colab summary 7.76 min and plot,parking,completed,0.3914,0.2822,0.1409,
-zeroshot_yolov8n,,yolov8n.pt,,640,16,0,Tesla T4,,,,,,Colab validation output,COCO weights,completed,0.8862,0.5297,0.4088,0.6511
-zeroshot_yolov8n_960,,yolov8n.pt,,960,16,0,Tesla T4,,,,,,Colab validation output,COCO weights,completed,0.8290,0.5761,0.4384,0.6983
-snow_baseline_42,,yolov8n.pt,42,640,16,100,Tesla T4,,,0.5920,0.5375,,Colab comparison and plot,snow_v3_500,completed,0.6724,0.5486,0.3181,
-snow_baseline_123,,yolov8n.pt,123,640,16,100,Tesla T4,,,,,,Colab loop,snow_v3_500,submitted,,,,
-snow_baseline_2026,,yolov8n.pt,2026,640,16,100,Tesla T4,,,,,,Colab loop,snow_v3_500,submitted,,,,
-snow_improved_42,,yolov8n.pt,42,960,16,100,Tesla T4,,,,,,Colab loop,snow_v3_500,submitted,,,,
-snow_improved_123,,yolov8n.pt,123,960,16,100,Tesla T4,,,,,,Colab loop,snow_v3_500,submitted,,,,
-snow_improved_2026,,yolov8n.pt,2026,960,16,100,Tesla T4,,,,,,Colab loop,snow_v3_500,submitted,,,,
+run,dataset_commit,model,seed,imgsz,batch,epochs,gpu,seconds,peak_val_map50_epoch,peak_val_map50,last_val_map50,best_pt_val_map50,source,dataset,status,val_precision,val_recall,val_map50_95,direct_val_map50,test_map50
+initial_baseline_42,4dc8a21,yolov8n.pt,42,640,16,100,Tesla T4,747.958,1,0.04594,0.00449,0.0458,results.csv and Colab final validation output,initial,completed,0.11999,0.13861,0.01369,,
+parking_baseline_42,,yolov8n.pt,42,640,16,100,Tesla T4,,24,0.2553,0.1726,,Colab summary 7.76 min and plot,parking,completed,0.3914,0.2822,0.1409,,
+zeroshot_yolov8n,,yolov8n.pt,,640,16,0,Tesla T4,,,,,,Colab validation output,COCO weights,completed,0.8862,0.5297,0.4088,0.6511,
+zeroshot_yolov8n_960,,yolov8n.pt,,960,16,0,Tesla T4,,,,,,Colab validation output,COCO weights,completed,0.8290,0.5761,0.4384,0.6983,
+snow_baseline_42,40d6d1d,yolov8n.pt,42,640,16,100,Tesla T4,1133.05,28,0.592,0.53755,0.5684958749674792,results/training/snow_baseline_42/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.67238,0.54864,0.31807,,0.4996695758032492
+snow_baseline_123,40d6d1d,yolov8n.pt,123,640,16,100,Tesla T4,1170.68,73,0.60387,0.5648,0.6035607979394959,results/training/snow_baseline_123/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.69186,0.56688,0.34622,,0.48224852756336284
+snow_baseline_2026,40d6d1d,yolov8n.pt,2026,640,16,100,Tesla T4,1240.19,25,0.5879,0.50778,0.5796032787177837,results/training/snow_baseline_2026/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.79065,0.46741,0.31903,,0.49455101267200646
+snow_improved_42,40d6d1d,yolov8n.pt,42,960,16,100,Tesla T4,1803.83,29,0.63978,0.56229,0.6186484050021831,results/training/snow_improved_42/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.71213,0.58911,0.37446,,0.6212965163515893
+snow_improved_123,40d6d1d,yolov8n.pt,123,960,16,100,Tesla T4,1829.03,65,0.65225,0.58451,0.6522277136184131,results/training/snow_improved_123/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.81976,0.5629,0.39489,,0.545227380889385
+snow_improved_2026,40d6d1d,yolov8n.pt,2026,960,16,100,Tesla T4,1831.8,74,0.62623,0.56801,0.6131592129819482,results/training/snow_improved_2026/results.csv and validation_all_runs.csv and test_all_runs.csv,snow_v3_500,completed,0.78725,0.56436,0.34765,,0.5352382413508568
