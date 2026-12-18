@@ -48,6 +48,18 @@ The [validation sweep](results/analysis/threshold_summary.csv) tested 19 thresho
 
 Boxes use pixel coordinates [left, top, right, bottom]. Sort detections by descending confidence, keeping file order for ties. Match each to the highest-IoU unused ground truth in its image if IoU reaches 0.50. Extra boxes count as false positives. Average interpolated precision at 101 recall levels, assigning zero to unreachable levels. For one class AP equals mAP. Validation used the Ultralytics validator and test used the notebook's custom evaluator.
 
+## Trained Model Weights
+
+Open [runs on Google Drive](https://drive.google.com/drive/folders/1hSRnj8v8_dv11HpDDayRcDy7SVwjrvDr?usp=sharing) and download the desired checkpoint. Paths are relative to the shared folder.
+
+| Seed | Baseline (640) | Higher resolution (960) |
+|---|---|---|
+| 42 | `snow_baseline_42/weights/best.pt` | `snow_improved_42/weights/best.pt` |
+| 123 | `snow_baseline_123/weights/best.pt` | `snow_improved_123/weights/best.pt` |
+| 2026 | `snow_baseline_2026/weights/best.pt` | `snow_improved_2026/weights/best.pt` |
+
+For the [Colab demo](notebooks/02_demo.ipynb), copy the 960 checkpoint for seed 42 to `MyDrive/car_detection/runs/snow_improved_42/weights/best.pt` or edit the notebook's `weights` path to match its location.
+
 ## Training and artifacts
 
 Training used Colab Tesla T4, Python 3.13.18, Ultralytics 8.4.247 and PyTorch 2.14.1 with CUDA 13.0. Final inference used CPU. Install [model dependencies](requirements.txt) in a compatible environment. For each pair of SIZE (640 or 960) and SEED (42, 123 or 2026), set NAME to the corresponding [experiment log](experiment_log.csv) entry. For example, from the repository root in Bash:
@@ -60,7 +72,7 @@ yolo detect train model=yolov8n.pt data="$PWD/dataset/data.yaml" imgsz=640 epoch
 Use each run's best.pt. Training and evaluation resolution changed together. The original Colab archive used train/images and valid/images with the same data in a different layout.
 
 - [Colab notebook](notebooks/01_training.ipynb) preserves the original cell order without outputs. It spans multiple sessions and assumes Drive archives and Colab packages including pandas and matplotlib. Review sections individually. Do not run all cells to reproduce saved scores.
-- [One-cell demo](notebooks/02_demo.ipynb) accepts a new image in Colab after dependency installation. It expects MyDrive/car_detection/runs/snow_improved_42/weights/best.pt. Weights are external and a download link is pending.
+- [One-cell demo](notebooks/02_demo.ipynb) accepts a new image in Colab after dependency installation and [checkpoint setup](#trained-model-weights).
 - [Training records](results/training/README.md) include 600 epochs, six parameter files, loss curves, confusion matrices and precision-recall plots. [SHA-256 checksums](results/training/weights.sha256) identify the external checkpoints. In the experiment log, val_precision, val_recall and val_map50_95 for fine-tuning refer to the peak validation AP50 epoch.
 - [Validation results](results/analysis/validation_all_runs.csv) use best.pt. The experiment log uses fractions, while the run summaries use percentages. Peak epoch metrics and checkpoint results can differ. Blank fields indicate unavailable or inapplicable values.
 - Preliminary validation AP@0.50 peaked at 4.59% on the initial training set, 25.53% on parking footage and 59.20% on Snow for seed 42. Original COCO weights achieved 65.11% at 640 and 69.83% at 960 without fine-tuning. These pilot results informed training data selection.
